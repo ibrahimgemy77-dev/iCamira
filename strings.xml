@@ -1,0 +1,14 @@
+<resources>
+<string name="photo">PHOTO</string>
+<string name="video">VIDEO</string>
+<string name="grid">Grid</string>
+<string name="timer">Timer</string>
+<string name="flash">Flash</string>
+<string name="flip">Flip</string>
+<string name="info">Info</string>
+<string name="last">Last shot</string>
+<string name="saved">Saved</string>
+<string name="error">Failed (check storage)</string>
+<string name="denied">Camera permission is required. Tap to allow.</string>
+<string name="exposure">Exposure</string>
+</resources>
